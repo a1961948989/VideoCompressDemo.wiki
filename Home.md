@@ -1,0 +1,9 @@
+安卓的主要的视频压缩实现方式有两种：
+1.FFmpeg 
+2.利用MediaCodec
+
+FFmpeg的优势在于可扩展性强，通过命令行执行不同命令，可实现不仅仅是压缩的各种对视频的操作，但是在压缩上效率较低
+MediaCodec相比与FFmpeg压缩起来速度更快
+
+本项目并未集成FFmpeg而是使用的SiliCompressor开源框架对视频进行压缩
+项目另外集成了一套压缩处理 相比于SiliCompressor更快 压缩体积更小 具体下载运行即可
